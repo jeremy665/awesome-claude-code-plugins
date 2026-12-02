@@ -133,6 +133,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Business Sales
 - [Drevon](https://drevon.dev) - Mac desktop workspace for GTM engineers. Run parallel AI agents powered by Claude Code, Codex, or Copilot to build target lists, score accounts, and pull prospect intel.
+- [ai-seo-agent](https://github.com/jeremy665/AI-SEO-Agent) - 13 MIT-licensed SEO & AEO skills + hosted OAuth 2.1 MCP server (`https://www.theseoagent.ai/mcp`) for technical site audits, live Google Search Console quick wins, real keyword volume, and CMS publishing.
 - [b2b-project-shipper](./plugins/b2b-project-shipper)
 - [customer-success-manager](./plugins/customer-success-manager)
 - [enterprise-onboarding-specialist](./plugins/enterprise-onboarding-specialist)
